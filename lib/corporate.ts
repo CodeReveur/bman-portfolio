@@ -374,15 +374,22 @@ export const SOCIAL_LINKS = [
   },
   {
     name: 'Instagram',
-    url: 'https://instagram.com/bman_rw',
-    handle: '@bman_rw',
+    url: 'https://instagram.com/bmanstock',
+    handle: '@bmanstock',
     icon: 'Instagram',
   },
 ];
 
+/** The BMan community on WhatsApp: customers, agents and the team. */
+export const COMMUNITY_URL = 'https://chat.whatsapp.com/HdptYaeD7LS7js8S8kWDVy';
+
+/** Where people apply to become a BMan agent. */
+export const RECRUITMENT_URL = 'https://agent.bman.rw/recruitment';
+
 export interface CorporateConfig {
   company_name: string;
   phone: string;
+  whatsapp: string;
   email: string;
   support_email: string;
   career_email: string;
@@ -392,7 +399,8 @@ export interface CorporateConfig {
 
 export const DEFAULT_CONFIG: CorporateConfig = {
   company_name: 'BMan',
-  phone: '+250 781 121 117',
+  phone: '+250 784 205 252',
+  whatsapp: '+250 781 121 117',
   email: 'info@bman.rw',
   support_email: 'info@bman.rw',
   career_email: 'ceo@bman.rw',
@@ -477,6 +485,7 @@ export async function fetchCorporateData(): Promise<{
     const config: CorporateConfig = {
       company_name: rawConfig.company_name || DEFAULT_CONFIG.company_name,
       phone: rawConfig.phone || DEFAULT_CONFIG.phone,
+      whatsapp: rawConfig.whatsapp || DEFAULT_CONFIG.whatsapp,
       email: rawConfig.email || DEFAULT_CONFIG.email,
       support_email: rawConfig.support_email || rawConfig.email || DEFAULT_CONFIG.support_email,
       career_email: rawConfig.career_email || rawConfig.careerEmail || DEFAULT_CONFIG.career_email,

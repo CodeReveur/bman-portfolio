@@ -21,6 +21,7 @@ export default function GalaxyNavbar() {
     { label: t('nav.services'), href: '/services' },
     { label: t('nav.about'), href: '/about' },
     { label: t('nav.contact'), href: '/contact' },
+    { label: t('nav.careers'), href: 'https://agent.bman.rw/recruitment' },
   ];
 
   const languages: { code: Language; label: string }[] = [

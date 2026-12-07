@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import { Providers } from './providers';
+import { VisitTracker } from '@/components/VisitTracker';
 import { GalaxyCanvas, GalaxyNavbar, GalaxyFooter, DynamicTabHeader } from '@/components';
 
 const geistSans = Geist({
@@ -120,7 +121,7 @@ export default function RootLayout({
                 'https://x.com/bman_rw',
                 'https://github.com/CodeReveur',
                 'https://youtube.com/@bman_technologies',
-                'https://instagram.com/bman_rw',
+                'https://instagram.com/bmanstock',
               ],
             }),
           }}
@@ -165,6 +166,7 @@ export default function RootLayout({
           {/* Global Minimal Footer */}
           <GalaxyFooter />
         </Providers>
+        <VisitTracker />
       </body>
     </html>
   );

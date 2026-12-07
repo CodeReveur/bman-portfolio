@@ -34,6 +34,11 @@ export const DICTIONARY: Translations = {
     rw: 'Twandikire',
     fr: 'Contact',
   },
+  'nav.careers': {
+    en: 'Become an agent',
+    rw: 'Ba umukozi',
+    fr: 'Devenir agent',
+  },
   'nav.launch_stock': {
     en: 'Launch Stock',
     rw: 'Tangira BMan Stock',
@@ -330,6 +335,41 @@ export const DICTIONARY: Translations = {
     en: 'All rights reserved.',
     rw: 'Uburenganzira bwose burabitswe.',
     fr: 'Tous droits réservés.',
+  },
+  'footer.join_community': {
+    en: 'Join the community',
+    rw: 'Injira mu muryango wacu',
+    fr: 'Rejoindre la communauté',
+  },
+  'footer.become_agent': {
+    en: 'Become an agent',
+    rw: 'Ba umukozi wa BMan',
+    fr: 'Devenir agent',
+  },
+  'contact.whatsapp': {
+    en: 'WhatsApp',
+    rw: 'WhatsApp',
+    fr: 'WhatsApp',
+  },
+  'contact.community_title': {
+    en: 'BMan community',
+    rw: 'Umuryango wa BMan',
+    fr: 'Communauté BMan',
+  },
+  'contact.community_body': {
+    en: 'News, tips and answers from the team and other businesses, in one WhatsApp group.',
+    rw: 'Amakuru, inama n\'ibisubizo biva ku ikipe no ku bandi bacuruzi, mu itsinda rimwe rya WhatsApp.',
+    fr: 'Actualités, conseils et réponses de l\'équipe et d\'autres entreprises, dans un groupe WhatsApp.',
+  },
+  'contact.agent_title': {
+    en: 'Work with us as an agent',
+    rw: 'Korana natwe nk\'umukozi',
+    fr: 'Travaillez avec nous comme agent',
+  },
+  'contact.agent_body': {
+    en: 'Sign up businesses near you and earn a commission. Apply on the recruitment portal.',
+    rw: 'Andikisha abacuruzi bakwegereye uhabwe komisiyo. Saba ku rubuga rw\'akazi.',
+    fr: 'Inscrivez des entreprises près de chez vous et touchez une commission. Postulez sur le portail.',
   },
   'footer.location': {
     en: 'Kigali, Rwanda',

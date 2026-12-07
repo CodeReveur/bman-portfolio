@@ -11,7 +11,7 @@ import {
   Instagram,
   ArrowUp,
 } from 'lucide-react';
-import { SOCIAL_LINKS } from '@/lib/corporate';
+import { SOCIAL_LINKS, COMMUNITY_URL, RECRUITMENT_URL } from '@/lib/corporate';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function GalaxyFooter() {
@@ -72,6 +72,12 @@ export default function GalaxyFooter() {
             <Link href="/contact" className="hover:text-black dark:hover:text-white transition-colors">
               {t('nav.contact')}
             </Link>
+            <a href={RECRUITMENT_URL} target="_blank" rel="noopener noreferrer" className="hover:text-black dark:hover:text-white transition-colors">
+              {t('footer.become_agent')}
+            </a>
+            <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer" className="hover:text-black dark:hover:text-white transition-colors">
+              {t('footer.join_community')}
+            </a>
           </div>
 
           {/* Back to top */}

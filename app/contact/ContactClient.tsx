@@ -4,6 +4,9 @@ import React, { useState } from 'react';
 import {
   Mail,
   Phone,
+  MessageCircle,
+  Users,
+  Briefcase,
   MapPin,
   Send,
   CheckCircle2,
@@ -14,7 +17,7 @@ import {
   Instagram,
   ArrowUpRight,
 } from 'lucide-react';
-import { SOCIAL_LINKS, CorporateConfig } from '@/lib/corporate';
+import { SOCIAL_LINKS, CorporateConfig, COMMUNITY_URL, RECRUITMENT_URL } from '@/lib/corporate';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function ContactClient({ config }: { config: CorporateConfig }) {
@@ -25,7 +28,8 @@ export default function ContactClient({ config }: { config: CorporateConfig }) {
 
   const email = config?.email || 'info@bman.rw';
   const careerEmail = config?.career_email || 'ceo@bman.rw';
-  const phone = config?.phone || '+250 781 121 117';
+  const phone = config?.phone || '+250 784 205 252';
+  const whatsapp = config?.whatsapp || '+250 781 121 117';
   const address = config?.address || 'Kigali, Rwanda';
   const workingHours = config?.working_hours || 'Mon–Fri, 08:00–18:00 CAT (Phone & WhatsApp)';
 
@@ -139,6 +143,51 @@ export default function ContactClient({ config }: { config: CorporateConfig }) {
                 </div>
               </div>
             </div>
+
+            <div className="flex items-center gap-3.5">
+              <div className="w-9 h-9 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-black/10 dark:border-white/10 flex items-center justify-center text-zinc-900 dark:text-white shrink-0">
+                <MessageCircle size={17} />
+              </div>
+              <div>
+                <div className="text-sm font-medium text-zinc-900 dark:text-white">{t('contact.whatsapp')}</div>
+                <a
+                  href={`https://wa.me/${whatsapp.replace(/\D/g, '')}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-zinc-700 dark:text-zinc-300 font-mono hover:text-emerald-500 transition-colors"
+                >
+                  {whatsapp}
+                </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Community and agent recruitment */}
+          <div className="grid gap-3 sm:grid-cols-2">
+            <a
+              href={COMMUNITY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-5 rounded-3xl mono-card block hover:border-black/20 dark:hover:border-white/20 transition-colors"
+            >
+              <Users size={17} className="text-zinc-900 dark:text-white" />
+              <div className="mt-3 text-sm font-medium text-zinc-900 dark:text-white flex items-center gap-1">
+                {t('contact.community_title')} <ArrowUpRight size={13} />
+              </div>
+              <p className="mt-1 text-xs text-zinc-500">{t('contact.community_body')}</p>
+            </a>
+            <a
+              href={RECRUITMENT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-5 rounded-3xl mono-card block hover:border-black/20 dark:hover:border-white/20 transition-colors"
+            >
+              <Briefcase size={17} className="text-zinc-900 dark:text-white" />
+              <div className="mt-3 text-sm font-medium text-zinc-900 dark:text-white flex items-center gap-1">
+                {t('contact.agent_title')} <ArrowUpRight size={13} />
+              </div>
+              <p className="mt-1 text-xs text-zinc-500">{t('contact.agent_body')}</p>
+            </a>
           </div>
 
           {/* Verified Social Media Channels */}
